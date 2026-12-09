@@ -1,0 +1,242 @@
+{
+ "bp_3x1000": {
+  "stem": "bp_3x1000",
+  "tag": "energy/bp_3x1000_s17",
+  "seconds": 107.81439089999185,
+  "own_cpu_s": 1527.453125,
+  "gross_j": {
+   "RAPL_Package0_PKG": 3491.2549050012603,
+   "CPU Power": 2294.9158901399933,
+   "GPU Power": 573.1922652623616
+  },
+  "idle_w": {
+   "RAPL_Package0_PKG": 17.966444475618495,
+   "CPU Power": 3.898103028941517,
+   "GPU Power": 4.8438815002163675
+  },
+  "net_j": {
+   "RAPL_Package0_PKG": 1554.2206603066936,
+   "CPU Power": 1875.5696605955898,
+   "GPU Power": 52.10202511363286
+  },
+  "pre": {
+   "seconds": 120.00416569999652,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 17.83929482105241,
+    "CPU Power": 3.8613826191495115,
+    "GPU Power": 4.526390186811191
+   },
+   "background_share": 0.1190835939768582
+  },
+  "post": {
+   "seconds": 120.00398219999624,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 18.093594130184584,
+    "CPU Power": 3.9348234387335226,
+    "GPU Power": 5.1613728136215435
+   },
+   "background_share": 0.12058925996416187
+  },
+  "background_share": 0.15246109413396725,
+  "valid": true,
+  "problems": [],
+  "trace_columns": [
+   "t_s",
+   "RAPL_Package0_PKG_w",
+   "CPU Power_w",
+   "GPU Power_w"
+  ],
+  "same_result": true,
+  "test_errors_old_new": {
+   "test_errs": [
+    150,
+    150
+   ]
+  },
+  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+ },
+ "ff_3x1000": {
+  "stem": "ff_3x1000",
+  "tag": "energy/ff_3x1000_s17",
+  "seconds": 585.55436010001,
+  "own_cpu_s": 8887.828125,
+  "gross_j": {
+   "RAPL_Package0_PKG": 19502.494664996862,
+   "CPU Power": 12986.575583702419,
+   "GPU Power": 3576.9591268775985
+  },
+  "idle_w": {
+   "RAPL_Package0_PKG": 18.06992437689626,
+   "CPU Power": 3.9661004588538757,
+   "GPU Power": 4.966560476940242
+  },
+  "net_j": {
+   "RAPL_Package0_PKG": 8921.578166408208,
+   "CPU Power": 10665.546171473314,
+   "GPU Power": 670.44350424404
+  },
+  "pre": {
+   "seconds": 120.00347890000558,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 17.866558086049853,
+    "CPU Power": 3.884371454862137,
+    "GPU Power": 4.599115086099831
+   },
+   "background_share": 0.12039038999035406
+  },
+  "post": {
+   "seconds": 120.00337610000861,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 18.27329066774267,
+    "CPU Power": 4.047829462845614,
+    "GPU Power": 5.334005867780654
+   },
+   "background_share": 0.1212693746455268
+  },
+  "background_share": 0.1542416907558393,
+  "valid": true,
+  "problems": [],
+  "trace_columns": [
+   "t_s",
+   "RAPL_Package0_PKG_w",
+   "CPU Power_w",
+   "GPU Power_w"
+  ],
+  "same_result": true,
+  "test_errors_old_new": {
+   "test_energy_errs": [
+    147,
+    147
+   ],
+   "test_softmax_errs": [
+    147,
+    147
+   ]
+  },
+  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+ },
+ "bp_4x2000": {
+  "stem": "bp_4x2000",
+  "tag": "energy/bp_4x2000_s17",
+  "seconds": 403.4332134000142,
+  "own_cpu_s": 6023.1875,
+  "gross_j": {
+   "RAPL_Package0_PKG": 14553.825539996848,
+   "CPU Power": 9401.975775165716,
+   "GPU Power": 2550.756106706336
+  },
+  "idle_w": {
+   "RAPL_Package0_PKG": 18.100019879115514,
+   "CPU Power": 3.9395933088454065,
+   "GPU Power": 5.008430022521013
+  },
+  "net_j": {
+   "RAPL_Package0_PKG": 7251.662120085607,
+   "CPU Power": 7813.13779370841,
+   "GPU Power": 530.8562786236698
+  },
+  "pre": {
+   "seconds": 120.00434949999908,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 17.83881743413627,
+    "CPU Power": 3.8701288972888332,
+    "GPU Power": 4.5900053842711435
+   },
+   "background_share": 0.12363646921373471
+  },
+  "post": {
+   "seconds": 120.00489369998104,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 18.361222324094754,
+    "CPU Power": 4.009057720401979,
+    "GPU Power": 5.426854660770882
+   },
+   "background_share": 0.12322495525264934
+  },
+  "background_share": 0.16674388051573255,
+  "valid": true,
+  "problems": [],
+  "trace_columns": [
+   "t_s",
+   "RAPL_Package0_PKG_w",
+   "CPU Power_w",
+   "GPU Power_w"
+  ],
+  "same_result": true,
+  "test_errors_old_new": {
+   "test_errs": [
+    150,
+    150
+   ]
+  },
+  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+ },
+ "ff_4x2000": {
+  "stem": "ff_4x2000",
+  "tag": "energy/ff_4x2000_s17",
+  "seconds": 2073.289148700016,
+  "own_cpu_s": 31598.453125,
+  "gross_j": {
+   "RAPL_Package0_PKG": 74877.21337500028,
+   "CPU Power": 48531.10668126494,
+   "GPU Power": 13424.598134632688
+  },
+  "idle_w": {
+   "RAPL_Package0_PKG": 17.995434743802097,
+   "CPU Power": 3.9298747284195947,
+   "GPU Power": 5.001109744939031
+  },
+  "net_j": {
+   "RAPL_Package0_PKG": 37567.47647045776,
+   "CPU Power": 40385.71034991589,
+   "GPU Power": 3058.8679818340534
+  },
+  "pre": {
+   "seconds": 120.00841950002359,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 17.797669302621426,
+    "CPU Power": 3.823712153088111,
+    "GPU Power": 4.574408858836346
+   },
+   "background_share": 0.11909564785783376
+  },
+  "post": {
+   "seconds": 120.00439069999265,
+   "ac": true,
+   "power_w": {
+    "RAPL_Package0_PKG": 18.193200184982768,
+    "CPU Power": 4.036037303751078,
+    "GPU Power": 5.427810631041716
+   },
+   "background_share": 0.11789933199503229
+  },
+  "background_share": 0.164103913578389,
+  "valid": true,
+  "problems": [],
+  "trace_columns": [
+   "t_s",
+   "RAPL_Package0_PKG_w",
+   "CPU Power_w",
+   "GPU Power_w"
+  ],
+  "same_result": true,
+  "test_errors_old_new": {
+   "test_energy_errs": [
+    150,
+    150
+   ],
+   "test_softmax_errs": [
+    164,
+    164
+   ]
+  },
+  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+ }
+}

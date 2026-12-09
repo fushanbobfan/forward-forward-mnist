@@ -1,0 +1,288 @@
+{
+ "n_test": 10000,
+ "records": [
+  {
+   "method": "ff_offline",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 17,
+   "goodness": 233,
+   "softmax": 189
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 17,
+   "output": 160
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 18,
+   "goodness": 256,
+   "softmax": 194
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 18,
+   "output": 161
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 19,
+   "goodness": 249,
+   "softmax": 232
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 19,
+   "output": 163
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 17,
+   "goodness": 227,
+   "softmax": 199
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 17,
+   "output": 162
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 18,
+   "goodness": 248,
+   "softmax": 217
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 18,
+   "output": 153
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 19,
+   "goodness": 282,
+   "softmax": 201
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 19,
+   "output": 160
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 17,
+   "goodness": 1625,
+   "softmax": 827
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 17,
+   "output": 225
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 18,
+   "goodness": 1975,
+   "softmax": 776
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 18,
+   "output": 236
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 19,
+   "goodness": 2537,
+   "softmax": 730
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 19,
+   "output": 234
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 17,
+   "goodness": 2143,
+   "softmax": 873
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 17,
+   "output": 238
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 18,
+   "goodness": 2699,
+   "softmax": 1336
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 18,
+   "output": 235
+  },
+  {
+   "method": "ff_offline",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 19,
+   "goodness": 2662,
+   "softmax": 855
+  },
+  {
+   "method": "bp_offline",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 19,
+   "output": 282
+  },
+  {
+   "method": "bp_onchip_aware",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 17,
+   "output": 155
+  },
+  {
+   "method": "bp_onchip_nominal",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 17,
+   "output": 139
+  },
+  {
+   "method": "bp_onchip_nominal",
+   "sigma": 0.0,
+   "chip": 1,
+   "seed": 17,
+   "output": 150
+  },
+  {
+   "method": "bp_onchip_aware",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 17,
+   "output": 145
+  },
+  {
+   "method": "bp_onchip_nominal",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 17,
+   "output": 157
+  },
+  {
+   "method": "bp_onchip_aware",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 17,
+   "output": 150
+  },
+  {
+   "method": "bp_onchip_nominal",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 17,
+   "output": 149
+  },
+  {
+   "method": "bp_onchip_aware",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 17,
+   "output": 142
+  },
+  {
+   "method": "bp_onchip_nominal",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 17,
+   "output": 148
+  },
+  {
+   "method": "ff_onchip",
+   "sigma": 0.5,
+   "chip": 1,
+   "seed": 17,
+   "goodness": 156,
+   "softmax": 155
+  },
+  {
+   "method": "ff_onchip",
+   "sigma": 0.0,
+   "chip": 1,
+   "seed": 17,
+   "goodness": 147,
+   "softmax": 147
+  },
+  {
+   "method": "ff_onchip",
+   "sigma": 1.0,
+   "chip": 1,
+   "seed": 17,
+   "goodness": 168,
+   "softmax": 163
+  },
+  {
+   "method": "ff_onchip",
+   "sigma": 0.5,
+   "chip": 2,
+   "seed": 17,
+   "goodness": 148,
+   "softmax": 151
+  },
+  {
+   "method": "ff_onchip",
+   "sigma": 1.0,
+   "chip": 2,
+   "seed": 17,
+   "goodness": 171,
+   "softmax": 170
+  }
+ ]
+}

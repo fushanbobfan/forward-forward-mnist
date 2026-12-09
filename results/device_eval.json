@@ -1,0 +1,745 @@
+{
+ "n_test": 10000,
+ "draws": 10,
+ "exact": [
+  {
+   "condition": "none (fixed gain errors only)",
+   "goodness": 156,
+   "softmax": 155,
+   "bp": 139
+  },
+  {
+   "condition": "read noise 0.2",
+   "goodness": 154,
+   "softmax": 152,
+   "bp": 134
+  },
+  {
+   "condition": "read noise 0.5",
+   "goodness": 198,
+   "softmax": 149,
+   "bp": 132
+  },
+  {
+   "condition": "write noise 1",
+   "goodness": 163,
+   "softmax": 156,
+   "bp": 147
+  },
+  {
+   "condition": "soft bounds at 10/sqrt(fan-in)",
+   "goodness": 146,
+   "softmax": 154,
+   "bp": 132
+  },
+  {
+   "condition": "soft bounds at 5/sqrt(fan-in)",
+   "goodness": 178,
+   "softmax": 223,
+   "bp": 133
+  },
+  {
+   "condition": "read 0.2 + write 1 + bounds at 10",
+   "goodness": 157,
+   "softmax": 161,
+   "bp": 136
+  }
+ ],
+ "read_tests": [
+  {
+   "condition": "none (fixed gain errors only)",
+   "test_read": 0.2,
+   "goodness": [
+    170,
+    159,
+    172,
+    168,
+    171,
+    178,
+    164,
+    169,
+    167,
+    152
+   ],
+   "goodness_shared": [
+    155,
+    167,
+    170,
+    161,
+    164,
+    176,
+    167,
+    171,
+    162,
+    170
+   ],
+   "softmax": [
+    165,
+    170,
+    169,
+    166,
+    168,
+    167,
+    172,
+    166,
+    174,
+    162
+   ],
+   "bp": [
+    144,
+    133,
+    129,
+    134,
+    140,
+    138,
+    143,
+    141,
+    140,
+    143
+   ]
+  },
+  {
+   "condition": "read noise 0.2",
+   "test_read": 0.2,
+   "goodness": [
+    172,
+    156,
+    166,
+    160,
+    159,
+    159,
+    173,
+    161,
+    154,
+    170
+   ],
+   "goodness_shared": [
+    156,
+    158,
+    157,
+    154,
+    165,
+    157,
+    158,
+    164,
+    166,
+    166
+   ],
+   "softmax": [
+    159,
+    160,
+    153,
+    153,
+    163,
+    158,
+    155,
+    161,
+    166,
+    168
+   ],
+   "bp": [
+    145,
+    131,
+    141,
+    139,
+    140,
+    146,
+    150,
+    135,
+    141,
+    143
+   ]
+  },
+  {
+   "condition": "read 0.2 + write 1 + bounds at 10",
+   "test_read": 0.2,
+   "goodness": [
+    162,
+    155,
+    162,
+    151,
+    166,
+    164,
+    164,
+    160,
+    160,
+    160
+   ],
+   "goodness_shared": [
+    157,
+    163,
+    156,
+    157,
+    167,
+    159,
+    159,
+    160,
+    162,
+    155
+   ],
+   "softmax": [
+    167,
+    167,
+    163,
+    159,
+    158,
+    162,
+    169,
+    170,
+    164,
+    163
+   ],
+   "bp": [
+    136,
+    134,
+    140,
+    141,
+    140,
+    142,
+    135,
+    139,
+    130,
+    138
+   ]
+  },
+  {
+   "condition": "none (fixed gain errors only)",
+   "test_read": 0.5,
+   "goodness": [
+    316,
+    283,
+    319,
+    303,
+    327,
+    344,
+    279,
+    323,
+    352,
+    341
+   ],
+   "goodness_shared": [
+    264,
+    271,
+    273,
+    275,
+    284,
+    288,
+    294,
+    268,
+    295,
+    258
+   ],
+   "softmax": [
+    242,
+    233,
+    250,
+    249,
+    256,
+    259,
+    245,
+    246,
+    253,
+    246
+   ],
+   "bp": [
+    163,
+    143,
+    156,
+    152,
+    163,
+    160,
+    166,
+    159,
+    159,
+    159
+   ]
+  },
+  {
+   "condition": "read noise 0.5",
+   "test_read": 0.5,
+   "goodness": [
+    215,
+    214,
+    223,
+    196,
+    222,
+    212,
+    226,
+    201,
+    207,
+    214
+   ],
+   "goodness_shared": [
+    201,
+    201,
+    213,
+    208,
+    220,
+    211,
+    217,
+    222,
+    224,
+    209
+   ],
+   "softmax": [
+    187,
+    189,
+    206,
+    196,
+    188,
+    183,
+    193,
+    204,
+    190,
+    201
+   ],
+   "bp": [
+    145,
+    138,
+    154,
+    144,
+    148,
+    154,
+    139,
+    146,
+    144,
+    138
+   ]
+  }
+ ],
+ "bounds": [
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 1, label rows",
+   "rms": 0.2105,
+   "w_max": 0.3571,
+   "share": 0.0689
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 1, image rows",
+   "rms": 0.038,
+   "w_max": 0.3571,
+   "share": 0.0003
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 2",
+   "rms": 0.0372,
+   "w_max": 0.3162,
+   "share": 6e-05
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 3",
+   "rms": 0.0359,
+   "w_max": 0.3162,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 1",
+   "rms": 0.0579,
+   "w_max": 0.3571,
+   "share": 0.00014
+  },
+  {
+   "net": "Backprop, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 2",
+   "rms": 0.0572,
+   "w_max": 0.3162,
+   "share": 8e-05
+  },
+  {
+   "net": "Backprop, none (fixed gain errors only)",
+   "bound": 10,
+   "part": "layer 3",
+   "rms": 0.0482,
+   "w_max": 0.3162,
+   "share": 2e-05
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 1, label rows",
+   "rms": 0.2105,
+   "w_max": 0.1786,
+   "share": 0.398
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 1, image rows",
+   "rms": 0.038,
+   "w_max": 0.1786,
+   "share": 0.00193
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 2",
+   "rms": 0.0372,
+   "w_max": 0.1581,
+   "share": 0.0019
+  },
+  {
+   "net": "FF, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 3",
+   "rms": 0.0359,
+   "w_max": 0.1581,
+   "share": 0.00012
+  },
+  {
+   "net": "Backprop, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 1",
+   "rms": 0.0579,
+   "w_max": 0.1786,
+   "share": 0.0102
+  },
+  {
+   "net": "Backprop, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 2",
+   "rms": 0.0572,
+   "w_max": 0.1581,
+   "share": 0.01592
+  },
+  {
+   "net": "Backprop, none (fixed gain errors only)",
+   "bound": 5,
+   "part": "layer 3",
+   "rms": 0.0482,
+   "w_max": 0.1581,
+   "share": 0.00575
+  },
+  {
+   "net": "FF, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 1, label rows",
+   "rms": 0.1161,
+   "w_max": 0.3571,
+   "share": 0.0
+  },
+  {
+   "net": "FF, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 1, image rows",
+   "rms": 0.0216,
+   "w_max": 0.3571,
+   "share": 0.0
+  },
+  {
+   "net": "FF, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 2",
+   "rms": 0.0161,
+   "w_max": 0.3162,
+   "share": 0.0
+  },
+  {
+   "net": "FF, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 3",
+   "rms": 0.012,
+   "w_max": 0.3162,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 1",
+   "rms": 0.0414,
+   "w_max": 0.3571,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 2",
+   "rms": 0.0336,
+   "w_max": 0.3162,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, soft bounds at 10/sqrt(fan-in)",
+   "bound": 10,
+   "part": "layer 3",
+   "rms": 0.0276,
+   "w_max": 0.3162,
+   "share": 0.0
+  },
+  {
+   "net": "FF, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 1, label rows",
+   "rms": 0.0781,
+   "w_max": 0.1786,
+   "share": 0.0004
+  },
+  {
+   "net": "FF, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 1, image rows",
+   "rms": 0.0177,
+   "w_max": 0.1786,
+   "share": 0.0
+  },
+  {
+   "net": "FF, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 2",
+   "rms": 0.0097,
+   "w_max": 0.1581,
+   "share": 0.0
+  },
+  {
+   "net": "FF, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 3",
+   "rms": 0.0082,
+   "w_max": 0.1581,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 1",
+   "rms": 0.0335,
+   "w_max": 0.1786,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 2",
+   "rms": 0.0229,
+   "w_max": 0.1581,
+   "share": 0.0
+  },
+  {
+   "net": "Backprop, soft bounds at 5/sqrt(fan-in)",
+   "bound": 5,
+   "part": "layer 3",
+   "rms": 0.0203,
+   "w_max": 0.1581,
+   "share": 0.0
+  }
+ ],
+ "levels": [
+  {
+   "condition": "none (fixed gain errors only)",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": -0.206,
+     "correct": 1.136,
+     "wrong": 0.813
+    },
+    {
+     "layer": 2,
+     "bias": -0.023,
+     "correct": 1.268,
+     "wrong": 0.668
+    },
+    {
+     "layer": 3,
+     "bias": -0.028,
+     "correct": 1.199,
+     "wrong": 0.621
+    }
+   ]
+  },
+  {
+   "condition": "read noise 0.2",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": -0.217,
+     "correct": 1.106,
+     "wrong": 0.787
+    },
+    {
+     "layer": 2,
+     "bias": -0.03,
+     "correct": 1.363,
+     "wrong": 0.686
+    },
+    {
+     "layer": 3,
+     "bias": -0.044,
+     "correct": 1.258,
+     "wrong": 0.634
+    }
+   ]
+  },
+  {
+   "condition": "read noise 0.5",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": -0.315,
+     "correct": 0.974,
+     "wrong": 0.61
+    },
+    {
+     "layer": 2,
+     "bias": -0.079,
+     "correct": 1.786,
+     "wrong": 0.743
+    },
+    {
+     "layer": 3,
+     "bias": -0.175,
+     "correct": 1.574,
+     "wrong": 0.64
+    }
+   ]
+  },
+  {
+   "condition": "write noise 1",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": -0.21,
+     "correct": 1.131,
+     "wrong": 0.812
+    },
+    {
+     "layer": 2,
+     "bias": -0.023,
+     "correct": 1.268,
+     "wrong": 0.673
+    },
+    {
+     "layer": 3,
+     "bias": -0.023,
+     "correct": 1.192,
+     "wrong": 0.626
+    }
+   ]
+  },
+  {
+   "condition": "soft bounds at 10/sqrt(fan-in)",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": 0.088,
+     "correct": 1.055,
+     "wrong": 0.893
+    },
+    {
+     "layer": 2,
+     "bias": 0.027,
+     "correct": 1.13,
+     "wrong": 0.817
+    },
+    {
+     "layer": 3,
+     "bias": 0.053,
+     "correct": 1.081,
+     "wrong": 0.81
+    }
+   ]
+  },
+  {
+   "condition": "soft bounds at 5/sqrt(fan-in)",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": 0.378,
+     "correct": 1.037,
+     "wrong": 0.927
+    },
+    {
+     "layer": 2,
+     "bias": 0.072,
+     "correct": 1.06,
+     "wrong": 0.903
+    },
+    {
+     "layer": 3,
+     "bias": 0.135,
+     "correct": 1.046,
+     "wrong": 0.907
+    }
+   ]
+  },
+  {
+   "condition": "read 0.2 + write 1 + bounds at 10",
+   "layers": [
+    {
+     "layer": 1,
+     "bias": 0.13,
+     "correct": 1.046,
+     "wrong": 0.891
+    },
+    {
+     "layer": 2,
+     "bias": 0.027,
+     "correct": 1.132,
+     "wrong": 0.857
+    },
+    {
+     "layer": 3,
+     "bias": 0.07,
+     "correct": 1.081,
+     "wrong": 0.837
+    }
+   ]
+  }
+ ],
+ "checks": [
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: none (fixed gain errors only)",
+   "ok": true
+  },
+  {
+   "name": "exact-read errors match the training log: none (fixed gain errors only)",
+   "ok": true
+  },
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: read noise 0.2",
+   "ok": true
+  },
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: read noise 0.5",
+   "ok": true
+  },
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: write noise 1",
+   "ok": true
+  },
+  {
+   "name": "exact-read errors match the training log: write noise 1",
+   "ok": true
+  },
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: soft bounds at 10/sqrt(fan-in)",
+   "ok": true
+  },
+  {
+   "name": "exact-read errors match the training log: soft bounds at 10/sqrt(fan-in)",
+   "ok": true
+  },
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: soft bounds at 5/sqrt(fan-in)",
+   "ok": true
+  },
+  {
+   "name": "exact-read errors match the training log: soft bounds at 5/sqrt(fan-in)",
+   "ok": true
+  },
+  {
+   "name": "shared-draw goodness test equals the plain one with exact reads: read 0.2 + write 1 + bounds at 10",
+   "ok": true
+  }
+ ]
+}

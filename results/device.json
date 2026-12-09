@@ -1,0 +1,65 @@
+[
+ {
+  "condition": "none (fixed gain errors only)",
+  "read": 0,
+  "write": 0,
+  "bound": 0,
+  "ff_goodness": 1.56,
+  "ff_softmax": 1.55,
+  "bp": 1.39
+ },
+ {
+  "condition": "read noise 0.2",
+  "read": 0.2,
+  "write": 0,
+  "bound": 0,
+  "ff_goodness": 1.72,
+  "ff_softmax": 1.54,
+  "bp": 1.36
+ },
+ {
+  "condition": "read noise 0.5",
+  "read": 0.5,
+  "write": 0,
+  "bound": 0,
+  "ff_goodness": 2.24,
+  "ff_softmax": 1.92,
+  "bp": 1.49
+ },
+ {
+  "condition": "write noise 1",
+  "read": 0,
+  "write": 1,
+  "bound": 0,
+  "ff_goodness": 1.63,
+  "ff_softmax": 1.56,
+  "bp": 1.47
+ },
+ {
+  "condition": "soft bounds at 10/sqrt(fan-in)",
+  "read": 0,
+  "write": 0,
+  "bound": 10,
+  "ff_goodness": 1.46,
+  "ff_softmax": 1.54,
+  "bp": 1.32
+ },
+ {
+  "condition": "soft bounds at 5/sqrt(fan-in)",
+  "read": 0,
+  "write": 0,
+  "bound": 5,
+  "ff_goodness": 1.78,
+  "ff_softmax": 2.23,
+  "bp": 1.33
+ },
+ {
+  "condition": "read 0.2 + write 1 + bounds at 10",
+  "read": 0.2,
+  "write": 1,
+  "bound": 10,
+  "ff_goodness": 1.65,
+  "ff_softmax": 1.66,
+  "bp": 1.39
+ }
+]
