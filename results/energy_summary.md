@@ -1,6 +1,6 @@
 # Energy of one training run (seed 17), from the RAPL counters
 
-Machine: AMD64 Family 26 Model 112 Stepping 0, AuthenticAMD, 32 logical CPUs, 16 threads per run; Windows power scheme: 27fa6203-3987-4dcc-918d-748559d549ec (performance). Net energy is the run's energy minus the mean idle power of the 120 s before and after it, times the run's length.
+Machine: AMD64 Family 26 Model 112 Stepping 0, AuthenticAMD, 32 logical CPUs, 16 threads per run; Windows power scheme: performance. Net energy is the run's energy minus the mean idle power of the 120 s before and after it, times the run's length.
 
 | Run | Minutes | Package net (kJ) | Cores net (kJ) | Package gross (kJ) | Idle package (W) | Other CPU use | Same test errors |
 | --- | --- | --- | --- | --- | --- | --- | --- |

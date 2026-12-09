@@ -67,6 +67,9 @@ def main():
     for path in sorted((ROOT / "results" / "insitu").glob("*.json")):
         r = json.loads(path.read_text())
         fin, info = r["final"], r["chip"]
+        seed = r["config"]["seed"] if r["tag"].startswith("ffchip") else r["seed"]
+        if seed != 17:  # the single-seed record; insitu_seeds.py covers seeds 17 to 21
+            continue
         if r["tag"].startswith("ffchip"):
             records.append(dict(method="ff_onchip", sigma=info["sigma"], chip=info["chip"], seed=r["config"]["seed"],
                                 goodness=fin["test_energy_errs"], softmax=fin["test_softmax_errs"]))

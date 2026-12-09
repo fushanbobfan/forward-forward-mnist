@@ -12,6 +12,7 @@ conditions can be compared draw by draw. FF's softmax weights stay exact.
 """
 import argparse
 import json
+import re
 import time
 from pathlib import Path
 
@@ -56,6 +57,8 @@ def main():
     with torch.no_grad():
         for path in sorted((ROOT / "runs").glob("ff_*.pt")):
             tag = path.stem
+            if not re.fullmatch(r"ff_(3x1000|4x2000)_s(17|18|19)", tag):  # the six FF nets of run_seeds.sh
+                continue
             if not tag.startswith(args.only):
                 continue
             _, arch, seed = tag.split("_")

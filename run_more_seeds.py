@@ -23,11 +23,12 @@ CONFIGS = [  # (tag stem, script, arguments), cheapest first within each seed
 
 
 def finished(tag):
+    """Done when the result file is complete and the weights are in runs/, which insitu_seeds.py loads."""
     try:
         r = json.loads((ROOT / "results" / f"{tag}.json").read_text())
     except (OSError, ValueError):
         return False
-    return r.get("final", {}).get("epochs_done") == r.get("epochs")
+    return r.get("final", {}).get("epochs_done") == r.get("epochs") and (ROOT / "runs" / f"{tag}.pt").exists()
 
 
 def main():

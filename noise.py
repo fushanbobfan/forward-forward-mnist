@@ -18,6 +18,7 @@ output layer, or FF's softmax weights). FF's goodness test has no output weights
 """
 import argparse
 import json
+import re
 import time
 from pathlib import Path
 
@@ -94,6 +95,9 @@ def main():
     with torch.no_grad():
         for path in sorted((ROOT / "runs").glob("*.pt")):
             tag = path.stem
+            # the 18 nets of run_seeds.sh; other runs in runs/ (more seeds, chip, device, 20 epochs) are not part of it
+            if not re.fullmatch(r"(ff|bp|bpnorm)_(3x1000|4x2000)_s(17|18|19)", tag):
+                continue
             if args.only and not tag.startswith(args.only):
                 continue
             family, arch, seed = tag.split("_")

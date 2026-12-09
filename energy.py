@@ -215,11 +215,11 @@ def summary(records):
 
 
 def scheme():
-    """The active power scheme's GUID and name; powercfg prints in the console code page, so read bytes."""
+    """The active power scheme's name; powercfg prints in the console code page, so read bytes."""
     try:
         out = subprocess.run(["powercfg", "/getactivescheme"], capture_output=True).stdout
         m = re.search(rb"([0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12})\s*\(([^)]*)\)", out)
-        return f"{m.group(1).decode()} ({m.group(2).decode('ascii', 'replace')})" if m else "unknown"
+        return m.group(2).decode('ascii', 'replace') if m else "unknown"
     except Exception:
         return "unknown"
 

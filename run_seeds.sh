@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Three seeds per configuration: backprop, backprop with FF's row normalization, and FF.
-# The FF seed-17 runs from run_all.sh are reused; everything else is trained here.
+# Every configuration is trained here for seeds 17 to 19.
 set -e
 cd "$(dirname "$0")"
 mkdir -p results/logs
@@ -17,10 +17,10 @@ for s in 17 18 19; do
     run "bpnorm_${d}_s$s" python bp.py --hidden $h --epochs 20 --seed $s --normrows
   done
 done
-for s in 18 19; do
+for s in 17 18 19; do
   run "ff_3x1000_s$s" python ff.py --hidden 1000 1000 1000 --epochs 60 --seed $s
 done
-for s in 18 19; do
+for s in 17 18 19; do
   run "ff_4x2000_s$s" python ff.py --hidden 2000 2000 2000 2000 --epochs 60 --seed $s
 done
 python check.py | tee results/logs/check_seeds.log

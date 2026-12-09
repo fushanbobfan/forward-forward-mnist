@@ -55,7 +55,7 @@
     150
    ]
   },
-  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+  "scheme": "performance"
  },
  "ff_3x1000": {
   "stem": "ff_3x1000",
@@ -117,7 +117,7 @@
     147
    ]
   },
-  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+  "scheme": "performance"
  },
  "bp_4x2000": {
   "stem": "bp_4x2000",
@@ -175,7 +175,7 @@
     150
    ]
   },
-  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+  "scheme": "performance"
  },
  "ff_4x2000": {
   "stem": "ff_4x2000",
@@ -237,6 +237,6 @@
     164
    ]
   },
-  "scheme": "27fa6203-3987-4dcc-918d-748559d549ec (performance)"
+  "scheme": "performance"
  }
 }

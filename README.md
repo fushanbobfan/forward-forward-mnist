@@ -85,7 +85,10 @@ python compute_curve.py      # validation error against training compute, from t
 python run_schedule_check.py # FF on a 20-epoch schedule, seeds 17 to 19, about 50 minutes, then schedule_check.py
 ```
 
-`run_seeds.sh` reuses the FF seed-17 runs of `run_all.sh`, the first single-seed pass. `check.py` uses 2%
+`run_all.sh` is the first single-seed pass (seed 17 only); `run_seeds.sh` trains every configuration for seeds 17
+to 19. The Python runners resume: they skip a run whose result file in `results/` is complete, and
+`run_more_seeds.py` also wants its weights in `runs/`, which `insitu_seeds.py` loads. Since the result files are
+part of this repository, delete a run's result file to train it again. `check.py` uses 2%
 because the paper (footnote 7) treats more than 2% on permutation-invariant MNIST as a sign that a
 procedure does not work nearly as well as backpropagation.
 
@@ -382,7 +385,7 @@ drift, no device-to-device spread in the bounds or step sizes, and no pulse disc
 | `bp.py` | backpropagation baseline, optionally with FF's row normalization |
 | `test_ff.py` | checks of the port |
 | `check.py` | pass/fail check over the 18 training runs |
-| `run_all.sh` | the first single-seed pass (four runs) |
+| `run_all.sh` | the first single-seed pass (four runs, seed 17) |
 | `run_seeds.sh` | the three-seed runs |
 | `noise.py` | test error of every saved net under weight noise |
 | `plot_noise.py` | figure and table of the noise results |
@@ -409,7 +412,7 @@ drift, no device-to-device spread in the bounds or step sizes, and no pulse disc
 | `insitu_seeds.py` | the on-chip table with five seeds per cell (offline nets deployed for seeds 17 to 21 too), mean, standard deviation and Welch's t-test; result: on the chip backprop ends below FF on all four chips (sigma 1: p = 0.002 and p < 0.001); `insitu.py` stays as the single-seed record |
 | `compute_curve.py` | validation error against cumulative training multiply-accumulates for the ten-seed runs, and the compute each method needs to reach a given error |
 | `measure_corr.py` | correlation of stored and effective hidden weights for the backprop nets trained on the sigma = 1 chips, with the weights' mean against their spread; result: 0.698 to 0.700 over 10 nets, against 1/sqrt(2) = 0.707 for zero-mean weights (the means are 0.15 to 0.23 of the spread); writes `results/corr_summary.md` |
-| `run_schedule_check.py`, `schedule_check.py` | FF on backprop's 20-epoch schedule (same shape, scaled), seeds 17 to 19, against the 60-epoch runs and backprop, with both FF tests (goodness and softmax; the softmax test wins after 20 epochs on some seeds); result: on every seed and at both sizes FF at 20 epochs trails both FF at 60 and backprop; its weights go to `runs/ff_*_e20_s*.pt`, which `label_rows.py` would also glob |
+| `run_schedule_check.py`, `schedule_check.py` | FF on backprop's 20-epoch schedule (same shape, scaled), seeds 17 to 19, against the 60-epoch runs and backprop, with both FF tests (goodness and softmax; the softmax test wins after 20 epochs on some seeds); result: on every seed and at both sizes FF at 20 epochs trails backprop with either test, and its goodness test trails FF at 60 epochs (its softmax test beats the 60-epoch one on seeds 17 and 19 at 4 x 2000); its weights go to `runs/ff_*_e20_s*.pt`, which `noise.py` and `label_rows.py` skip |
 | `results/repro/` | the seed-17 rerun that confirmed the environment reproduces an archived chip run exactly (2026-11-19) |
 
 ## License
